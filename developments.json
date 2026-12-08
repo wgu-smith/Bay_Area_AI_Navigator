@@ -1,7 +1,30 @@
 {
  "last_run": "2026-12-07",
- "note": "Automated run: 0 new item(s) added; 8 of 8 feeds read.",
+ "note": "Automated run: 1 new item(s) added; 8 of 8 feeds read.",
  "items": [
+  {
+   "title": "Brammer: Don’t let San Jose’s mayor sell out the city to his corporate donors with data center standards",
+   "category": "public sector",
+   "source_url": "https://sanjosespotlight.com/brammer-dont-let-san-joses-mayor-sell-out-the-city-to-his-corporate-donors-with-data-center-standards/",
+   "source_type": "Independently reported",
+   "place": "San Jos[eé]",
+   "published_on": "2026-12-07",
+   "last_verified": "2026-12-07",
+   "area": "Silicon Valley",
+   "assessed_by": "automated",
+   "scores": {
+    "source": 30,
+    "corroboration": 0,
+    "specificity": 15,
+    "significance": 14,
+    "strength": 59,
+    "relevance": {
+     "Stanford": 0,
+     "Silicon Valley": 70,
+     "San Francisco": 0
+    }
+   }
+  },
   {
    "title": "Op-ed: San Jose can set the country’s strongest data center standards",
    "category": "public sector",
@@ -246,5 +269,5 @@
   ],
   "admission_threshold": 50
  },
- "checked_at": "2026-12-07T21:57:16Z"
+ "checked_at": "2026-12-08T07:42:19Z"
 }
