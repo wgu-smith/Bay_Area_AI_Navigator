@@ -1,7 +1,30 @@
 {
  "last_run": "2026-12-28",
- "note": "Automated run: 0 new item(s) added; 7 of 8 feeds read.",
+ "note": "Automated run: 1 new item(s) added; 7 of 8 feeds read.",
  "items": [
+  {
+   "title": "Mountain View air taxi company lays off 75% of its workforce",
+   "category": "funding",
+   "source_url": "https://sanjosespotlight.com/mountain-view-air-taxi-company-lays-off-75-of-its-workforce/",
+   "source_type": "Independently reported",
+   "place": "Mountain View",
+   "published_on": "2026-12-28",
+   "last_verified": "2026-12-28",
+   "area": "Silicon Valley",
+   "assessed_by": "automated",
+   "scores": {
+    "source": 30,
+    "corroboration": 0,
+    "specificity": 15,
+    "significance": 5,
+    "strength": 50,
+    "relevance": {
+     "Stanford": 0,
+     "Silicon Valley": 70,
+     "San Francisco": 0
+    }
+   }
+  },
   {
    "title": "Santa Clara County to use AI surveillance tools in its jails",
    "category": "public sector",
@@ -315,5 +338,5 @@
   ],
   "admission_threshold": 50
  },
- "checked_at": "2026-12-28T17:48:48Z"
+ "checked_at": "2026-12-29T01:53:59Z"
 }
